@@ -1,28 +1,28 @@
 class Octen < Formula
   desc "Octen CLI — web search, extract, chat, embeddings, and MCP/Skills setup"
   homepage "https://github.com/Octen-Team/octen-cli"
-  version "0.17.0"
+  version "0.17.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Octen-Team/octen-cli/releases/download/v0.17.0/octen-darwin-arm64"
-      sha256 "e6e0ef2a5ddf6ce5a5763cd8be435168f8cbc7958254fff954e057b81a1cd54a"
+      url "https://github.com/Octen-Team/octen-cli/releases/download/v0.17.1/octen-darwin-arm64"
+      sha256 "f8ee904b0ef4f4ebe1900189e3fda234bb05bb02d931daf068f5c9c00065c8f5"
     end
     on_intel do
-      url "https://github.com/Octen-Team/octen-cli/releases/download/v0.17.0/octen-darwin-x64"
-      sha256 "37601d11bdf5276414eff9d1236211159049714f2e6c43203bc4eead571427e8"
+      url "https://github.com/Octen-Team/octen-cli/releases/download/v0.17.1/octen-darwin-x64"
+      sha256 "b600fef2a95f830b198f40cb4282e43fed263d8acd1ee24e7e2b1bfed818f687"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Octen-Team/octen-cli/releases/download/v0.17.0/octen-linux-arm64"
-      sha256 "7c1450a4b73a8abe6c09899f4cdcdeed4e13614e29f5ffacc5f8aae7f3be11bc"
+      url "https://github.com/Octen-Team/octen-cli/releases/download/v0.17.1/octen-linux-arm64"
+      sha256 "42798d95c5ea5281d8f0d2f063d29bd66fdc3e5b65cce2661c38b0b85316fae4"
     end
     on_intel do
-      url "https://github.com/Octen-Team/octen-cli/releases/download/v0.17.0/octen-linux-x64"
-      sha256 "7eab4d6aa2f131dbca3ab4712e139e2b785324f5bcb21a2e64c2cf032b84ec20"
+      url "https://github.com/Octen-Team/octen-cli/releases/download/v0.17.1/octen-linux-x64"
+      sha256 "426ea618a2f1a51d99df1199632aa81a134c9fbd5be8330f806a79d936d53595"
     end
   end
 
